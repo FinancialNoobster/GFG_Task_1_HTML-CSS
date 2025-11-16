@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        *{
+            margin: 10px;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .nav-bar{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        a:hover {
+        font-size: 40px;
+        }
+        .blank-box{
+            height: 100px;
+            font-size: 20px;
+            background-color: aqua;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .box-1{
+            background-color: grey;
+            animation-name: row-1;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-2{
+            background-color: grey;
+            animation-name: row-1;
+            animation-duration: 2s;
+            animation-delay: 1s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-3{
+            background-color: grey;
+            animation-name: row-1;
+            animation-duration: 2s;
+            animation-delay: 2s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-4{
+            background-color: grey;
+            animation-name: row-1;
+            animation-duration: 2s;
+            animation-delay: 3s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-5{
+            background-color: grey;
+            animation-name: row-2;
+            animation-duration: 2s;
+            animation-delay: 4s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-6{
+            background-color: grey;
+            animation-name: row-2;
+            animation-duration: 2s;
+            animation-delay: 5s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-7{
+            background-color: grey;
+            animation-name: row-2;
+            animation-duration: 2s;
+            animation-delay: 6s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-8{
+            background-color: grey;
+            animation-name: row-2;
+            animation-duration: 2s;
+            animation-delay: 7s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-9{
+            background-color: grey;
+            animation-name: row-3;
+            animation-duration: 2s;
+            animation-delay: 8s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-10{
+            background-color: grey;
+            animation-name: row-3;
+            animation-duration: 2s;
+            animation-delay: 9s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-11{
+            background-color: grey;
+            animation-name: row-3;
+            animation-duration: 2s;
+            animation-delay: 10s;
+            animation-timing-function: ease-in-out;
+        }
+        .box-12{
+            background-color: grey;
+            animation-name: row-3;
+            animation-duration: 2s;
+            animation-delay: 11s;
+            animation-timing-function: ease-in-out;
+        }
+        @keyframes row-1 {
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(-90px);
+            }
+            0%{
+                transform: translate(0,0);
+            } 
+        }
+        @keyframes row-2 {
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(-110px);
+            }
+            0%{
+                transform: translate(0,0);
+            } 
+        } 
+        @keyframes row-3 {
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(-130px);
+            }
+            0%{
+                transform: translate(0,0);
+            } 
+        }  
+
+    </style>
+</head>
+<header class="nav-bar">
+    <a href="Home.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Projects.html">Projects</a>
+    <a href="Contact.html">Contact</a> 
+</header>
+<body>
+    <div class="blank-box">Languages I Know:</div>
+    <div class="container">
+        <div class="box-1">Html</div>
+        <div class="box-2">CSS</div>
+        <div class="box-3">Javascript</div>
+        <div class="box-4">React JS</div>
+        <div class="box-5">Node JS</div>
+        <div class="box-6">Mongo DB</div>
+        <div class="box-7">Git & Github</div>
+        <div class="box-8">Python</div>
+        <div class="box-9">Flask Backend</div>
+        <div class="box-10">SQL Lite</div>
+        <div class="box-11">Solidty</div>
+        <div class="box-12">Blockchain Development</div>
+    </div>
+</body>
+<footer>
+    Copyright@2025 by Viranch Gupta
+</footer>
+</html>
